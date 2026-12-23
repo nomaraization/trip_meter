@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<!-- SPDX-FileCopyrightText: 2026 Shuji Togawa -->
+<!-- SPDX-License-Identifier: BSD-3-Clause -->
+<package format="3">
+  <name>trip_meter</name>
+  <version>0.1.0</version>
+  <description>Measure planar travel distance and compare laps from odometry.</description>
+  <maintainer email="342796872+nomaraization@users.noreply.github.com">Shuji Togawa</maintainer>
+  <license>BSD-3-Clause</license>
+  <exec_depend>rcl_interfaces</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <test_depend>python3-pytest</test_depend>
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
